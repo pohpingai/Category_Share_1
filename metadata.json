@@ -1,0 +1,5 @@
+{
+  "name": "Actual vs Forecast Dashboard",
+  "description": "A dark-themed React dashboard comparing 2024/2025 Actuals vs Evo and Crystal Forecasts.",
+  "requestFramePermissions": []
+}
